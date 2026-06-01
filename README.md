@@ -1,6 +1,4 @@
 ## Hi there 👋
-
-<!--
 I'm Najeh, a Virtual Assistant based in Kenya.
 
 I help businesses stay organized by managing calendars, emails, and daily tasks so they can focus on what matters most.
@@ -26,4 +24,4 @@ This is my portfolio where I share small projects, systems I’ve built, and thi
 - I like keeping things simple, clear, and efficient  
 - I’m always learning and improving my skills  
 - I enjoy helping others stay productive and focused  
--->
+
